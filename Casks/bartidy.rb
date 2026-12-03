@@ -4,7 +4,7 @@ cask "bartidy" do
 
   url "https://github.com/3499623985/BarTidy/releases/download/v#{version}/BarTidy-#{version}-macos-universal.dmg"
   name "BarTidy"
-  desc "Lightweight macOS menu bar manager with a self-healing Watchdog"
+  desc "Lightweight menu bar manager with a self-healing Watchdog"
   homepage "https://github.com/3499623985/BarTidy"
 
   livecheck do
