@@ -2,10 +2,10 @@ cask "bartidy" do
   version "0.1.0"
   sha256 "b7c394dbd87ccb1fe0946573b7115040d82a19288ccea107b10495a774ccdc44"
 
-  url "https://github.com/3499623985/BarTidy/releases/download/v#{version}/BarTidy-#{version}-macos-universal.dmg"
+  url "https://github.com/nslogname/BarTidy/releases/download/v#{version}/BarTidy-#{version}-macos-universal.dmg"
   name "BarTidy"
   desc "Lightweight menu bar manager with a self-healing Watchdog"
-  homepage "https://github.com/3499623985/BarTidy"
+  homepage "https://github.com/nslogname/BarTidy"
 
   livecheck do
     url :url
