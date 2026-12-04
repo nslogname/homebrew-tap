@@ -15,6 +15,8 @@ cask "jdk-manager" do
     strategy :github_latest
   end
 
+  depends_on :macos
+
   app "JDK Manager.app"
 
   uninstall quit: "com.nslogname.jdk-manager"
