@@ -1,9 +1,9 @@
 cask "jdk-manager" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.0"
-  sha256 arm:   "055e82276c6c61d4b4e941a18b2cac0647739f7f2c5f6dd95839e828ce10f5f1",
-         intel: "e7670d1ccb2c4c0eaf6f1cc5999f39048a38706b1052b7118794431f4f5d1f18"
+  version "0.2.0"
+  sha256 arm:   "8c62039797558315fa7cefe93f975ca03310aa7d5d353cbe41ee6fea1db70409",
+         intel: "42d821e90e22549572c12151c233afa18e5e05b79c4dd2eaa787001ce567ea9d"
 
   url "https://github.com/nslogname/jdk-manager/releases/download/v#{version}/JDK-Manager-#{version}-macos-#{arch}.dmg"
   name "JDK Manager"
