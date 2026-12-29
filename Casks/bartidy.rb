@@ -1,6 +1,6 @@
 cask "bartidy" do
-  version "0.2.0"
-  sha256 "826c358e6a13efd08360e6dc4e5e26aa35b21b26f7dc50ae57c77a2918995710"
+  version "1.0.0"
+  sha256 "414239a888b8cb71ad9855e1c362f3bc48ef0cb1c0edf69110b1dc319f49949c"
 
   url "https://github.com/nslogname/BarTidy/releases/download/v#{version}/BarTidy-#{version}-macos-universal.dmg"
   name "BarTidy"
@@ -12,6 +12,7 @@ cask "bartidy" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :sonoma
 
   app "BarTidy.app"
