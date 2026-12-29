@@ -6,7 +6,7 @@ Official Homebrew Tap for [BarTidy](https://github.com/nslogname/BarTidy), [JDK 
 
 | Cask | App | Description | Install |
 | :--- | :--- | :--- | :--- |
-| `bartidy` | [BarTidy](https://github.com/nslogname/BarTidy) | Lightweight macOS menu bar manager with a self-healing Watchdog | `brew install --cask --no-quarantine nslogname/tap/bartidy` |
+| `bartidy` | [BarTidy](https://github.com/nslogname/BarTidy) | Lightweight macOS menu bar manager with a self-healing Watchdog | `brew install --cask nslogname/tap/bartidy` |
 | `jdk-manager` | [JDK Manager](https://github.com/nslogname/jdk-manager) | Lightweight desktop JDK version manager with a native Rust shim | `brew install --cask --no-quarantine nslogname/tap/jdk-manager` |
 
 ## Usage
@@ -14,7 +14,7 @@ Official Homebrew Tap for [BarTidy](https://github.com/nslogname/BarTidy), [JDK 
 ### Install directly
 
 ```bash
-brew install --cask --no-quarantine nslogname/tap/bartidy
+brew install --cask nslogname/tap/bartidy
 brew install --cask --no-quarantine nslogname/tap/jdk-manager
 ```
 
@@ -22,7 +22,7 @@ brew install --cask --no-quarantine nslogname/tap/jdk-manager
 
 ```bash
 brew tap nslogname/tap
-brew install --cask --no-quarantine bartidy
+brew install --cask bartidy
 brew install --cask --no-quarantine jdk-manager
 ```
 
@@ -37,4 +37,4 @@ brew uninstall --cask --zap bartidy
 brew uninstall --cask --zap jdk-manager
 ```
 
-> **First launch note**: Since community builds are ad-hoc signed, pass `--no-quarantine` on install or right-click the `.app` → **Open** on first launch.
+> **First launch note**: BarTidy is notarized by Apple and opens without extra steps. For other community builds that are ad-hoc signed, pass `--no-quarantine` on install or right-click the `.app` → **Open** on first launch.
