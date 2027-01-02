@@ -1,6 +1,6 @@
 cask "bartidy" do
-  version "1.1.0"
-  sha256 "285fca67bcf575313cdc4637afdabfdbaf33ee651f87abbb5ad17e115ad472a5"
+  version "1.2.0"
+  sha256 "153cfef3854f642af6e8b390e3d22ec632858f7ff125e4bf43f678844d4fb3e9"
 
   url "https://github.com/nslogname/BarTidy/releases/download/v#{version}/BarTidy-#{version}-macos-universal.dmg"
   name "BarTidy"
